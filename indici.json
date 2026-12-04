@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-11-06",
+ "aggiornato": "2026-12-04",
  "fonte": "PUN Index GME mensile (monorario, F1, F2, F3) e PSV day ahead mensile (PSVDA, €/Smc con PCS 0,03852 GJ/Smc) come pubblicati da ARERA/GME e riportati da A2A e Must Energia",
  "postino": {
   "aggiunti": [
-   "PUN 2026-10 = [0.230817, 0.233394, 0.252135, 0.215884] (GME (prezzi orari ufficiali) + A2A (dati GME/ARERA))",
-   "PSV 2026-10 = 0.945436 (ARERA (CMEM, PSV day ahead) + A2A (PSV day ahead))"
+   "PUN 2026-11 = [0.248848, 0.274265, 0.25916, 0.225054] (GME (prezzi orari ufficiali) + A2A (dati GME/ARERA))",
+   "PSV 2026-11 = 0.964319 (ARERA (CMEM, PSV day ahead) + A2A (PSV day ahead))"
   ],
-  "ultimo_controllo": "2026-12-03"
+  "ultimo_controllo": "2026-12-04"
  },
  "psv": {
   "2024-10": 0.43269,
@@ -33,7 +33,8 @@
   "2026-07": 0.606917,
   "2026-08": 0.686889,
   "2026-09": 0.843639,
-  "2026-10": 0.945436
+  "2026-10": 0.945436,
+  "2026-11": 0.964319
  },
  "pun": {
   "2024-01": [
@@ -239,6 +240,12 @@
    0.233394,
    0.252135,
    0.215884
+  ],
+  "2026-11": [
+   0.248848,
+   0.274265,
+   0.25916,
+   0.225054
   ]
  }
 }
