@@ -6,7 +6,7 @@
    "PUN 2026-11 = [0.248848, 0.274265, 0.25916, 0.225054] (GME (prezzi orari ufficiali) + A2A (dati GME/ARERA))",
    "PSV 2026-11 = 0.964319 (ARERA (CMEM, PSV day ahead) + A2A (PSV day ahead))"
   ],
-  "ultimo_controllo": "2026-12-07"
+  "ultimo_controllo": "2026-12-08"
  },
  "psv": {
   "2024-10": 0.43269,
